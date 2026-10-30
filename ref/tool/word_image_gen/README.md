@@ -9,16 +9,26 @@
 ```bash
 python gen_hints_with_codex.py
 python gen_img_with_codex.py
+python gen_img_with_api.py
 ```
 
-대기 후 이미지 생성 진행.(1시간후, 2시간후, 3시간후, 4시간후, 5시간후)
+대기 후 이미지 생성 진행.(1시간후, 2시간후, 3시간후, 4시간후)
 ```bash
 timeout /t 3600 /nobreak && python gen_img_with_codex.py
 timeout /t 7200 /nobreak && python gen_img_with_codex.py
 timeout /t 10800 /nobreak && python gen_img_with_codex.py
 timeout /t 14400 /nobreak && python gen_img_with_codex.py
+```
+
+5시간후 대기 후 이미지 생성 진행.
+```bash
 timeout /t 18000 /nobreak && python gen_img_with_codex.py
 ```
+10시간후 대기 후 이미지 생성 진행.
+```bash
+timeout /t 36000 /nobreak && python gen_img_with_codex.py
+```
+
 첫 번째 명령은 `words.txt`로 `scene_hints.json`만 만듭니다. 두 번째 명령은
 `scene_hints.json`만 읽어 `new/*.png`를 만듭니다. 따라서 이미지를 확인한 뒤 JSON의
 장면 설명이나 추론 수준을 직접 수정하고 이미지 생성만 다시 실행할 수 있습니다.
@@ -33,11 +43,17 @@ timeout /t 18000 /nobreak && python gen_img_with_codex.py
 make install      # .venv 생성 + requirements.txt 설치
 make hints        # gen_hints_with_codex.py 실행
 make images       # gen_img_with_codex.py 실행
+make api-images   # OpenAI Images API로 gen_img_with_api.py 실행
+make delayed-images "2026-10-13 00:06:21" # 해당 KST 시각에 이미지 생성
 make freeze       # 설치된 패키지를 requirements.txt에 기록
 make clean        # __pycache__ 정리
 make clean-venv   # .venv 삭제
 make reset        # .venv 삭제 후 재설치
 ```
+
+`delayed-images`의 시각은 `YYYY-MM-DD HH:MM:SS` 형식의 한국 시간(KST)입니다.
+이미 지난 시각이나 잘못된 형식을 입력하면 이미지 생성을 시작하지 않고 종료합니다.
+대기를 취소하려면 `Ctrl+C`를 누릅니다.
 
 Python 버전은 `Makefile` 상단의 `PY_VERSION`에서 지정합니다(기본 3.13). Windows에서는
 `py -3.13`, 그 외 환경에서는 `python3.13`으로 가상환경을 만듭니다. 모든 타깃이
@@ -176,3 +192,37 @@ Unix 시각을 한국 시간(KST)으로 변환해 콘솔과 로그에 해제 예
 
 시도별 기록은 `logs/`에 저장됩니다. Git 작업은 사용자가 직접 관리하며, 스크립트와
 하위 Codex 작업은 Git 명령을 실행하지 않습니다.
+
+## OpenAI Images API로 이미지 생성
+
+`gen_img_with_api.py`는 Codex 사용량 제한 대신 별도 과금되는 OpenAI Images API를
+사용합니다. API 키는 사용자 홈의 `C:\Users\wogud\.secrets\openai.env`에 저장합니다.
+
+```powershell
+make install
+notepad C:\Users\wogud\.secrets\openai.env
+make api-images
+```
+
+`openai.env`에는 아래처럼 키를 한 줄로 입력합니다.
+
+```dotenv
+OPENAI_API_KEY=발급받은_API_키
+```
+
+기본 설정은 `gpt-image-2.5-flare`, `1024x1024`, `low` 품질입니다. 앞서 계산한 저비용
+텍스트-이미지 요금에 맞추기 위해 참고 PNG 전송은 기본적으로 끕니다. 참고 이미지를
+스타일 입력으로 사용하려면 `gen_img_with_api.py`의 `USE_REFERENCE_IMAGES`를 `True`로
+바꿀 수 있지만, 세 이미지의 입력 토큰 요금이 매 호출에 추가됩니다.
+
+API 응답마다 모델, 크기, 품질, 배경, 입력·출력 토큰 및 추정 비용을
+`logs/api-usage.jsonl`에 즉시 한 줄씩 추가합니다. 이미지 저장이나 검증이 나중에
+실패해도 이미 소비된 API 사용량은 이 파일에 남습니다. 단어별 상세 로그에도 같은
+`usage`와 추정 비용이 기록되고, 실행 마지막에는 해당 실행의 합계가 출력됩니다.
+추정 비용은 코드에 명시된 `2026-10-24` 표준 처리 단가를 사용하므로 공식 요금이
+바뀌면 단가 상수도 갱신해야 합니다.
+
+키 파일은 프로젝트 밖에 있으며 API 키는 로그에 기록하지 않습니다. 운영체제 환경 변수
+`OPENAI_API_KEY`가 이미 설정되어 있으면 그 값을 파일보다 우선합니다. 단어별 API 호출은
+한 번만 하며 SDK 자동 재시도도 끕니다. 성공한 PNG만 `scene_hints.json`에서 즉시
+제거하므로 중간에 중단되면 같은 명령으로 남은 단어부터 이어서 실행할 수 있습니다.
