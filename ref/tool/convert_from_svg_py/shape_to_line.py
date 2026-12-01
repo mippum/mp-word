@@ -48,27 +48,43 @@ def convert_from_png_to_ppm():
 def convert_from_ppm_to_line_svg():
     subprocess.run(['autotrace', 'output.ppm', '--centerline', '--output-format', 'svg', '--output-file', 'output.svg'])
 
-path = '/Users/kei/github/mp-word/assets/images/words'
+# path = '/Users/kei/github/mp-word/assets/images/words'
+path = r'I:\github\mp-word\assets\images\words'
 
 def copy_from_assets(word):
-    '/github/mp-word/'
-    shutil.copy(path + '/_' + word + '/word_icon.svg', 'word_icon.svg')
+    word_svg_path = ''
+    try:
+        # base_path = r'I:\github\mp-word\assets\images\words'
+        # base_path = os.path.join('I:', 'github', 'mp-word', 'assets', 'images', 'words')
+        # word_svg_path = os.path.join('I:', 'github', 'mp-word', 'assets', 'images', 'words', '/', f'_{word}', 'word_icon.svg')
+        word_svg_path = path + rf'\_{word}\word_icon.svg'
+        # shutil.copy(path + '/_' + word + '/word_icon.svg', 'word_icon.svg')
+        # word_svg_path = os.path.join(base_path, '/', f'_{word}', 'word_icon.svg')
+        shutil.copy(word_svg_path, 'word_icon.svg')
+    except Exception as e:
+        # print(word)
+        # print(word_svg_path)
+        raise
 
 def copy_to_assets(word):
     shutil.copy('output.svg', path + '/' + word + '/word_icon.svg')
 def main():
 
-    words = [f for f in os.listdir(path) if os.path.isdir(os.path.join(path, f))]
+    # words = [f.replace('_', '') for f in os.listdir(path) if os.path.isdir(os.path.join(path, f))]
+    # words = ['april']
     # words = ['she', 'he']
     # words = ['a']
 
     # for word in words:
+
+    for word in words:
     #     print(word)
-    #     copy_from_assets(word)
-    #     convert_from_svg_to_png()
-        copy_from_assets(word)
-        convert_from_svg_to_png()
-        shutil.copy('output.png', f'work/{word}.png')
+        try:
+            copy_from_assets(word)
+            convert_from_svg_to_png()
+            shutil.copy('output.png', f'work/{word}.png')
+        except Exception as e:
+            print(word)
 
     #     convert_from_png_to_ppm()
     #     convert_from_ppm_to_line_svg()
