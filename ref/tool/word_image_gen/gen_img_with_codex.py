@@ -30,6 +30,11 @@ LOG_DIR = PROJECT_DIR / "logs"
 
 TIMEOUT_SECONDS = 20 * 60
 REASONING_EFFORTS = ("none", "low", "medium", "high", "xhigh", "max")
+SERVICE_ERROR_LINE_PATTERN = re.compile(
+    r"^\s*(?:(?:\d{4}-\d{2}-\d{2}T\S+)\s+)?"
+    r"(?:ERROR|FATAL)(?:\s*:|\s+[A-Za-z0-9_.:-]+\s*:)",
+    re.IGNORECASE,
+)
 USAGE_LIMIT_PATTERN = re.compile(
     r"(?:you(?:['\N{RIGHT SINGLE QUOTATION MARK}])?ve hit your usage limit"
     r"|usage_limit_(?:reached|exceeded)"
@@ -37,7 +42,7 @@ USAGE_LIMIT_PATTERN = re.compile(
     re.IGNORECASE,
 )
 USAGE_LIMIT_RESET_AT_PATTERN = re.compile(
-    r"resets_at\\?[\"']?\s*:\s*(\d+)",
+    r"(?:resets_at|resetsAt)\\?[\"']?\s*:\s*(\d+)",
     re.IGNORECASE,
 )
 MODEL_CAPACITY_PATTERN = re.compile(
@@ -74,6 +79,25 @@ def extract_usage_limit_reset_at(output: str) -> int | None:
     if match is None:
         return None
     return int(match.group(1))
+
+
+def is_service_error_line(output: str) -> bool:
+    """Return true only for Codex CLI/service error lines, not echoed commands."""
+    return SERVICE_ERROR_LINE_PATTERN.search(output) is not None
+
+
+def is_usage_limit_error(output: str) -> bool:
+    return (
+        is_service_error_line(output)
+        and USAGE_LIMIT_PATTERN.search(output) is not None
+    )
+
+
+def is_model_capacity_error(output: str) -> bool:
+    return (
+        is_service_error_line(output)
+        and MODEL_CAPACITY_PATTERN.search(output) is not None
+    )
 
 
 def format_usage_limit_reset_time(reset_at: int) -> str:
@@ -374,7 +398,7 @@ def stream_codex(
             print(f"[{label}] {output_line}", end="")
             log.write(output_line)
             log.flush()
-            if USAGE_LIMIT_PATTERN.search(output_line):
+            if is_usage_limit_error(output_line):
                 usage_limit_hit = True
                 usage_limit_reset_at = extract_usage_limit_reset_at(output_line)
                 try:
@@ -400,7 +424,7 @@ def stream_codex(
                 log.write(message)
                 log.flush()
                 break
-            if MODEL_CAPACITY_PATTERN.search(output_line):
+            if is_model_capacity_error(output_line):
                 model_capacity_hit = True
                 try:
                     process.kill()
