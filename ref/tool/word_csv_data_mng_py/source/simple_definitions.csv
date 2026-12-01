@@ -1110,7 +1110,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd1c-cd03-70f5-725b-732d8a2b3aa1,01992796-f3ee-7002-f4c0-e53b769eb6b1,stage,ko,단계 / 무대,단계. 무대.
 0199dd1c-cd84-7004-9e0a-59a0158a73a2,01992799-0f75-70b1-ab45-57e574958e08,feeling,ko,감정 / 느낌,감정. 느낌.
 0199dd1c-ce19-7085-dab1-ea7db5123efd,0199279a-3573-70ee-82c0-3be7d36a9ac3,usually,ko,보통 / 대개,보통. 대개.
-0199dd1c-cea2-700a-7b4d-0d5da93614c1,01992799-0759-7056-aa51-98065597f504,evening,ko,저녁 / 밤 전의 시간대,저녁. 밤 전의 시간대.
+0199dd1c-cea2-700a-7b4d-0d5da93614c1,01992799-0759-7056-aa51-98065597f504,evening,ko,저녁 (밤 전의 시간대),저녁.
 0199dd1c-cf29-7072-9594-24fc7d800ab1,0199279b-0781-70e2-be12-1f67a401197b,external,ko,외부의 / 외면적인,외부의. 외면적인.
 0199dd1c-cfc7-70c5-98a7-7e820fc6b123,01992797-7acd-7091-44a3-6204ef9f4ca2,expand,ko,확장하다 / 늘리다,확장하다. 늘리다.
 0199dd1c-d062-7023-5230-fc5fe4580d3b,01992797-7231-70cc-5752-92e6c732a7ab,effort,ko,노력 / 수고,노력. 수고.
@@ -1269,7 +1269,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd1d-2de8-70c4-f26e-50497d96768e,01992797-1e28-708f-46b4-b15ab167f07a,agency,ko,기관 / 대행사,기관. 대행사.
 0199dd1d-2e80-7005-ee95-23f0458cedfb,0199279a-761a-708d-adbc-a3fd0833e8ed,audience,ko,청중 / 관객,청중. 관객.
 0199dd1d-2f16-7041-23ea-2912dd1cf474,01992797-d081-70e7-f30a-5796ecd97ad5,medium,ko,매체 / 중간의,매체. 중간의.
-0199dd1d-2fd0-70cb-5442-4fc8f987b701,01992797-5d4d-7031-7acd-9686dec337c8,cursor,ko,커서 / 화면상 입력 위치 표시자,커서. 화면상 입력 위치 표시자.
+0199dd1d-2fd0-70cb-5442-4fc8f987b701,01992797-5d4d-7031-7acd-9686dec337c8,cursor,ko,커서,커서.
 0199dd1d-30c3-7008-4c64-0e1c639ad86d,0199279f-e976-70d6-adde-50f7e38c12b7,preference,ko,선호 / 기호,선호. 기호.
 0199dd1d-31a2-702d-f235-3463547e79e2,01992799-6cca-7020-cda1-c1df1bea428d,measure,ko,측정하다 / 조치,측정하다. 조치.
 0199dd1d-3270-7016-ab16-6fe635560e44,019927a2-c45f-7069-482f-14d8fa5bd92d,installation,ko,설치 / 설비,설치. 설비.
@@ -1809,7 +1809,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd1f-c5fc-705f-59a2-20ba4118b542,0199279c-1aa7-7098-5c04-01fade6b7c2d,somebody,ko,누군가,누군가.
 0199dd1f-c7db-70ce-c778-04ac508fd88d,01992799-8c53-7088-0582-79d8ce7e0dc9,operate,ko,작동하다 / 운영하다 / 수술하다,작동하다. 운영하다. 수술하다.
 0199dd1f-ca09-704d-3f56-f2bac9c373f9,01992796-13ad-7011-b34d-671c5864eb6e,loud,ko,시끄러운 / 큰 소리로,시끄러운. 큰 소리로.
-0199dd1f-cbd4-70f6-0a4d-66153ae2bd0b,0199279a-e374-7055-0e49-427275f46315,dialogue,ko,대화 / 대본의 대사,대화. 대본의 대사.
+0199dd1f-cbd4-70f6-0a4d-66153ae2bd0b,0199279a-e374-7055-0e49-427275f46315,dialogue,ko,대화 / 대사,대화. 대사.
 0199dd1f-cd7a-70b0-7f6a-96b1b576308c,01992796-0bae-709a-f2eb-c20cf5a55ad5,jump,ko,뛰다 / 점프,뛰다. 점프.
 0199dd1f-cf2c-707a-fa72-4c28e4fb3b36,0199279d-05b1-70ec-51d3-2c6165d7048e,determine,ko,결정하다 / 판단하다,결정하다. 판단하다.
 0199dd1f-d07c-701b-b021-9587e6e8d677,0199279e-4fa6-707e-b613-400763da19f1,supported,ko,지지된 / 지원받은,지지된. 지원받은.
@@ -1915,7 +1915,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd22-e6e5-7089-1ffe-9d1697b1b36b,0199279b-cd8e-7078-adfa-de6560b25aac,pressing,ko,시급한 / 긴급한,시급한. 긴급한.
 0199dd22-e77f-70c2-38d3-7ae611a60839,01992797-7c29-70ac-fef3-c3f88ddba194,factor,ko,요인 / 요소,요인. 요소.
 0199dd22-e82b-709b-f3ec-c41003e15c29,01992796-d352-70ac-2acf-8e59145a868f,queer,ko,이상한 / (LGBTQ+) 퀴어,이상한. 퀴어.
-0199dd22-e8cc-7056-690e-0903f6c5f787,0199279a-4497-70e6-b4d4-06a218949b4d,welcome,ko,환영하다 / 기꺼운,환영하다. 기꺼운.
+0199dd22-e8cc-7056-690e-0903f6c5f787,0199279a-4497-70e6-b4d4-06a218949b4d,welcome,ko,환영하다 / 기꺼이,환영하다. 기꺼이.
 0199dd22-e971-704c-b9b6-66dc19e9459b,0199277f-92a4-70c3-8242-c207df44b6c5,ton,ko,톤(무게 단위) / 많은 양,톤. 많은 양.
 0199dd22-ea04-7013-e647-b2a626ce9273,0199277f-73e5-704f-6a23-74dae8fa2be9,pot,ko,냄비 / 항아리,냄비. 항아리.
 0199dd22-eaa9-70d5-7df1-3e6337ebf0f0,019927a0-c7b3-7039-7bba-33d17e018dbc,combination,ko,결합 / 조합,결합. 조합.
@@ -2194,7 +2194,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd23-a5aa-70c2-fa9d-21d1b30c2491,01992798-191c-7061-32d9-a7b79deed14a,scheme,ko,계획 / 계략,계획. 계략.
 0199dd23-a68b-700e-877b-d2abe061432f,019927a1-a0ff-7095-c620-503001733dda,preliminary,ko,예비의 / 사전 준비,예비의. 사전 준비.
 0199dd23-a75d-7016-597d-637a3ab3d0fa,0199279d-dc40-70f2-4a9d-35325a2ccd81,perfectly,ko,완벽하게,완벽하게.
-0199dd23-a814-703c-aa9f-1cae155d94cd,01992799-9d20-70f6-809e-981dcba2c6f8,percent,ko,% / 퍼센트,%. 퍼센트.
+0199dd23-a814-703c-aa9f-1cae155d94cd,01992799-9d20-70f6-809e-981dcba2c6f8,percent,ko,% / 퍼센트,퍼센트.
 0199dd23-a91a-7008-ba8b-8706899b6c4b,0199279d-2c27-7056-4453-d52f6e98b0a6,establish,ko,설립하다 / 확립하다,설립하다. 확립하다.
 0199dd23-aa09-7060-27a3-bbbe876a7d35,01992798-628c-701e-a8ed-a987a7b07b59,weekly,ko,매주의 / 주간의,매주의. 주간의.
 0199dd23-aad2-7026-c04d-405c0d2cb505,01992798-34ee-70cf-658f-9b59ed96290c,stress,ko,스트레스 / 강조하다,스트레스. 강조하다.
@@ -2232,7 +2232,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd23-c7c5-7001-f2b7-bf95ac9f189a,019927a1-ce62-7036-9031-44c1faa13937,requirement,ko,요건 / 필요조건,요건. 필요조건.
 0199dd23-c891-704a-e8aa-9a044654d11a,0199277f-250c-70ab-7f7c-ee333778b521,cop,ko,(속어) 경찰,경찰.
 0199dd23-c989-707f-c55f-8ea696fc2ce7,01992796-3889-708c-3977-abf3bedc12c9,thug,ko,폭력배 / 깡패,폭력배. 깡패.
-0199dd23-ca7a-70f1-7577-f258e46962af,0199279a-946f-702b-f857-cbf158e46e78,brethren,ko,형제들 (brother의 고어/종교적 표현),형제들.
+0199dd23-ca7a-70f1-7577-f258e46962af,0199279a-946f-702b-f857-cbf158e46e78,brethren,ko,"같은 신자, 형제들 (brother의 고어 복수형)",같은 신자. 형제들.
 0199dd23-cb9e-7051-b492-beffc5d9f12c,01992799-d458-70f5-3e57-fce68a016701,rounded,ko,둥근 / 포괄적인,둥근. 포괄적인.
 0199dd23-cc8c-7071-8d6f-864ffc000b37,01992798-0fbb-70a0-f6ed-c1fdae712a80,riding,ko,타기 / 승마,타기. 승마.
 0199dd23-cd92-709b-ab86-9f8ad4882a3d,01992796-64d8-70d3-e70b-836c95a57a73,coast,ko,해안 / 관성으로 움직이다,해안. 관성으로 움직이다.
@@ -2423,7 +2423,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd24-a934-7093-4cc5-f4756ec69598,01992798-1dba-703e-bf03-d211e131530b,severe,ko,심한 / 엄격한,심한. 엄격한.
 0199dd24-aaad-7025-563f-375a1b7a11e8,01992796-8b8a-70db-a8b6-9add86068db0,giant,ko,거인 / 거대한,거인. 거대한.
 0199dd24-ac05-709e-3c52-e8932606ac4c,0199279c-2c0f-7067-a815-70f3715c7740,strongly,ko,강력하게,강력하게.
-0199dd24-ad42-7035-b6ee-86d597737c15,01992796-c680-7013-4f53-b07b55381ce4,ounce,ko,온스(무게 단위) / 약 28g,온스. 약 이십 팔 그램.
+0199dd24-ad42-7035-b6ee-86d597737c15,01992796-c680-7013-4f53-b07b55381ce4,ounce,ko,"온스(무게 단위, 약 28g), 조금",온스. 조금.
 0199dd24-aea1-7001-e269-67cabd536914,0199279c-9e2d-705a-7745-f3f3e7aa9c11,attendant,ko,종업원 / 승무원,종업원. 승무원.
 0199dd24-afc4-7032-3265-62bf93a47b7a,01992798-0d3b-7006-8898-621f75ed4181,resume,ko,다시 시작하다 / 이력서,다시 시작하다. 이력서.
 0199dd24-b166-70ba-b34f-755d711f4911,019927a4-0ff0-7054-30f8-46798840a783,significantly,ko,상당히 / 현저히,상당히. 현저히.
@@ -2712,7 +2712,7 @@ id,word_id,word,language,definition,read_aloud
 0199dd4e-0c53-70c2-5c83-7de60a826b91,0199279b-e5bb-7064-248a-46c1f37b8d54,relation,ko,관계 / 관련성 / 친척,관계. 관련성. 친척.
 0199dd4e-0d54-7021-3298-642cb1f1a460,0199279c-61ee-7063-e13b-87f42d048fc0,updating,ko,(update의 현재분사) 갱신 중 / 업데이트 중,갱신 중. 업데이트 중.
 0199dd4e-0e4e-7084-5623-aefbe1729aaa,01992796-5903-70b8-d80f-c6b020907183,brand,ko,상표 / 브랜드 / 낙인을 찍다,상표. 브랜드. 낙인을 찍다.
-0199dd4e-0f2b-703d-c830-976533d38728,01992796-f1ed-70a7-062c-cb74e10b93c1,spite,ko,(구) 악의 / 에도 불구하고(in spite of),악의. 에도 불구하고.
+0199dd4e-0f2b-703d-c830-976533d38728,01992796-f1ed-70a7-062c-cb74e10b93c1,spite,ko,(구) 악의 / 불구하고(in spite of),악의. 불구하고.
 0199dd4e-102a-70e6-c735-b1d8273bb1c7,01992798-531a-70bd-34cd-6592aca7404d,unique,ko,독특한 / 유일한,독특한. 유일한.
 0199dd4e-1117-70ee-beef-6f5e89954fcd,019938e8-80ce-702a-42cc-39b9f3940a77,pissed,ko,(비격식) 화난 / 술 취한(영국),화난. 술 취한.
 0199dd4e-11e2-7015-39df-b1d61c0be452,01992799-c6e9-7034-42b0-ab455bf9cd17,renewed,ko,갱신된 / 새로워진,갱신된. 새로워진.
@@ -27710,7 +27710,7 @@ id,word_id,word,language,definition,read_aloud
 0199debb-e7d0-7045-0135-098ca288c02a,0199279e-835f-7038-c530-a092fd3821fe,virtually,ko,사실상 / 거의 / 가상으로,사실상. 거의. 가상으로.
 0199debb-e805-7056-b071-24627e4f1372,01992798-1e3d-7019-0fff-cd07bc99c617,shadow,ko,그림자 / 추적하다,그림자. 추적하다.
 0199debb-e845-707c-8a3d-953443b3b87e,01992797-1d3e-7028-1e22-4f25ce9788e4,advice,ko,조언 / 충고,조언. 충고.
-0199debb-e871-70bf-02d0-0bc6bf68cbc1,01992796-ed97-70f6-26df-eaf50d60ba81,snake,ko,뱀 / 교활한 사람,뱀. 교활한 사람.
+0199debb-e871-70bf-02d0-0bc6bf68cbc1,01992796-ed97-70f6-26df-eaf50d60ba81,snake,ko,뱀,뱀.
 0199debb-e88e-70a4-f2d2-42d66a909127,0199279b-9de2-7066-c08e-87f94983b3f9,offshore,ko,연안 밖의 / 해외의,연안 밖의. 해외의.
 0199debb-e8b8-701f-4a17-96a7839b7da3,0199277f-fa7a-704c-446d-58712e9458fd,butt,ko,엉덩이 / 끝 / (담배) 꽁초,엉덩이. 끝. 꽁초.
 0199debb-e8e3-7055-97f7-0f68da089efd,019927a1-3f4a-7064-ab2c-dbc64a24d6c0,integration,ko,통합 / 결합,통합. 결합.
@@ -27727,7 +27727,7 @@ id,word_id,word,language,definition,read_aloud
 0199debb-ea4e-70e3-e8de-a085bc1c5969,01992798-14d8-7031-2c48-e49d682eb1ea,sacred,ko,신성한 / 성스러운,신성한. 성스러운.
 0199debb-ea79-70c1-b750-6d32b2e45e2a,01992796-280f-701b-ad10-4c498bdfb7f8,rand,ko,남아프리카 화폐 단위,남아프리카 화폐 단위.
 0199debb-ea9a-7080-2740-ce45f2e8b5cf,01992796-1782-702f-357c-cd8c58145d96,mile,ko,마일 (길이 단위),마일.
-0199debb-eac8-7053-a333-1ae93f80c24c,0199279a-63ec-70c9-c16b-d4e4f9310a9e,american,ko,미국의 / 미국인,미국의. 미국인.
+0199debb-eac8-7053-a333-1ae93f80c24c,0199279a-63ec-70c9-c16b-d4e4f9310a9e,american,ko,아메리카의 / 미국의 / 미국인,아메리카의. 미국의. 미국인.
 0199debb-eadd-70c6-8e73-959013af31e9,01992798-957d-70dd-18e3-2514f282b2f5,beneath,ko,~의 아래에 / 밑에,무엇무엇의 아래에. 밑에.
 0199debb-eb12-7048-b19c-f8083f22ee41,0199279a-e6dc-706d-aa0a-34e7e8d26480,disaster,ko,재난 / 참사,재난. 참사.
 0199debb-eb29-7036-1df1-5f090f31ca5e,019927a3-413e-70d2-79e5-12ab1f9db2a5,subcommittee,ko,소위원회,소위원회.
@@ -27874,10 +27874,10 @@ id,word_id,word,language,definition,read_aloud
 0199debb-ffd2-7001-690d-07fbd22a5c50,01992798-ff3a-708a-7ac4-67b862c1a3ea,endless,ko,끝없는 / 무한한,끝없는. 무한한.
 0199debb-fffb-70b8-fbbf-ccc05a848716,0199279b-700f-70a7-1a8c-6e8347db72ab,longboat,ko,롱보트 / 긴 배,롱보트. 긴 배.
 0199debc-001c-7045-169f-d75a3d24fb7b,0199279e-2a50-70ab-cbf6-6f4a24d6c556,separator,ko,분리기 / 구분하는 것,분리기. 구분하는 것.
-0199debc-0041-70ab-caf1-59e880ca6fce,01992796-dcf6-7068-1638-d68415dc10ba,rooms,ko,방들 / room의 복수,방들. room의 복수.
+0199debc-0041-70ab-caf1-59e880ca6fce,01992796-dcf6-7068-1638-d68415dc10ba,rooms,ko,방들 (room의 복수),방들.
 0199debc-0063-70a3-1a9a-b4b87a3ab7e6,01992797-7702-7022-0ddc-24223ecf522f,entity,ko,실체 / 존재,실체. 존재.
 0199debc-0084-707d-17fe-b38376c47602,0199279f-e00e-7001-6e21-5d6c06db3783,pleasantly,ko,기분 좋게 / 유쾌하게,기분 좋게. 유쾌하게.
-0199debc-00b2-70f2-a76d-2d987581263a,01992799-5d54-7096-f60e-63c8be60a518,letting,ko,허락하는 것 / let의 진행형,허락하는 것. let의 진행형.
+0199debc-00b2-70f2-a76d-2d987581263a,01992799-5d54-7096-f60e-63c8be60a518,letting,ko,허락하는 것 (let의 진행형),허락하는 것.
 0199debc-00ee-7046-9b36-3d8d0ea0f4e7,0199279a-c52f-700b-91b3-cde61ad0c156,contrary,ko,반대의 / 상반되는 것,반대의. 상반되는 것.
 0199debc-010b-70f1-db73-af124e52ae71,019936cd-ace7-70d8-5e4c-630c1237ddad,lb,ko,파운드 (무게 단위),파운드.
 0199debc-013b-7005-9bfa-0f5ea9350faa,0199279d-ef0e-709a-bde4-3e8bfc4b82ac,practical,ko,실용적인 / 실제적인,실용적인. 실제적인.
@@ -27889,14 +27889,14 @@ id,word_id,word,language,definition,read_aloud
 0199debc-022e-70b8-7318-1e4d27dee2ce,0199279a-f888-7061-33dd-ba0a0703fce3,emphasis,ko,강조 / 중요성,강조. 중요성.
 0199debc-025d-70d9-388b-12b864cac787,0199279e-b2af-7046-767c-0ccacb9ba569,assumption,ko,가정 / 추정,가정. 추정.
 0199debc-0273-70f9-b28f-b7e44fe27ed0,019927a1-08e2-70d4-0cc2-a8010c39fa37,explanation,ko,설명 / 해명,설명. 해명.
-0199debc-0295-7042-e8c2-141b4f382c37,01992797-9e07-70b8-c09a-c0f27d9b8ffa,hearts,ko,심장 / 마음 / heart의 복수,심장. 마음. heart의 복수.
+0199debc-0295-7042-e8c2-141b4f382c37,01992797-9e07-70b8-c09a-c0f27d9b8ffa,hearts,ko,심장 / 마음 (heart의 복수),심장. 마음.
 0199debc-02b8-70b4-ea79-9da76e2fa19a,0199279d-acf7-7066-462b-08a82ef026f1,migration,ko,이주 / 이동,이주. 이동.
 0199debc-02d1-7045-b8c8-bf66c08e87fb,01992797-c7b7-70b0-fddf-6661b668e955,loudly,ko,시끄럽게 / 크게,시끄럽게. 크게.
 0199debc-02f1-70cb-5441-4cbabe876c85,0199279d-6d2d-70e9-4292-12a3fd0525aa,identical,ko,똑같은 / 동일한,똑같은. 동일한.
 0199debc-0309-7030-8d33-571d8d675fa5,01992796-4265-708b-2310-e755f3c0ea51,wrap,ko,감싸다 / 포장하다,감싸다. 포장하다.
 0199debc-032e-70f3-f4ed-c207db3475ab,0199279e-4784-70a2-7b82-1afca02af64e,strategic,ko,전략적인 / 중요한,전략적인. 중요한.
 0199debc-034f-7065-2485-305f4c5ff9c1,019927a4-2930-7025-029b-04413a5f2fcc,unfortunately,ko,불행하게도 / 안타깝게도,불행하게도. 안타깝게도.
-0199debc-0363-70bd-7b32-8b1ef9809774,0199279c-0779-7064-f086-d07f0cbc8c86,sessions,ko,회의 / 세션 / session의 복수,회의. 세션. session의 복수.
+0199debc-0363-70bd-7b32-8b1ef9809774,0199279c-0779-7064-f086-d07f0cbc8c86,sessions,ko,회의 / 세션 (session의 복수),회의. 세션.
 0199debc-0392-70f2-3a4c-d12f7ad7c248,0199279c-565d-70df-0a95-cd43e7bbf184,ultimate,ko,최종의 / 궁극적인,최종의. 궁극적인.
 0199debc-03aa-70cc-490a-548ab6ef8cec,019927a0-6e21-70ff-e88e-0d96c92a78da,unexpected,ko,예상치 못한,예상치 못한.
 0199debc-03c3-702d-e6f6-1ca9fbecab94,0199279e-adba-7025-e1f7-2f0798e09c6b,appreciate,ko,감사하다 / 이해하다 / 평가하다,감사하다. 이해하다. 평가하다.
@@ -27917,7 +27917,7 @@ id,word_id,word,language,definition,read_aloud
 0199debc-05e1-70e4-429e-51bcb762c4b1,0199279c-0c49-70ef-2901-89adc5d2cd8c,shooting,ko,사격 / 촬영 / 총격 사건,사격. 촬영. 총격 사건.
 0199debc-0601-7034-4fec-b2b677339c72,01992780-c36e-70f3-b3a7-2ce90767f283,fool,ko,바보 / 속이다,바보. 속이다.
 0199debc-0620-70b2-e76c-69c8ad0b30d0,01992796-a7e2-70b8-29a8-cc03ad5abc9c,knock,ko,두드리다 / 충격을 주다,두드리다. 충격을 주다.
-0199debc-0648-70fd-cc05-b8898601764d,01992797-1453-70b6-64d3-f2447b9faa73,woods,ko,숲 / wood의 복수,숲. wood의 복수.
+0199debc-0648-70fd-cc05-b8898601764d,01992797-1453-70b6-64d3-f2447b9faa73,woods,ko,숲 (wood의 복수),숲.
 0199debc-0661-7021-a7dd-60474480b300,0199279d-01a2-708a-2727-4f14792344e9,dependent,ko,의존하는 / 부양가족,의존하는. 부양가족.
 0199debc-067c-70ef-3b5d-218e654f5ad9,0199279d-7ec2-70fd-eeb0-a425cd947cb1,interface,ko,인터페이스 / 접점,인터페이스. 접점.
 0199debc-069d-7056-6a0f-0d164826e711,0199277f-e38d-7018-f994-f923c46ac8aa,bold,ko,굵은 / 대담한,굵은. 대담한.

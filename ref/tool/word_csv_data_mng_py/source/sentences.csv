@@ -659,7 +659,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-7979-70f9-20b8-37ebf2fc1679,01992796-6bf4-7075-ee4a-a662f8b398df,daily,I read the news daily.,저는 매일 뉴스를 읽습니다.,저는 매일 뉴스를 읽습니다.
 0199de5f-798b-70e8-9329-13e5429a3c5d,0199bf49-713f-708c-42a7-7c7aef3a5809,tonne,The truck can carry one tonne.,트럭은 1톤을 실을 수 있어요.,트럭은 일 톤을 실을 수 있어요.
 0199de5f-79a2-70e8-a06a-31b702e57391,01992796-55f4-7001-c6dd-fd5cd71d0ce9,block,Our house is on the next block.,우리 집은 다음 블록에 있어.,우리 집은 다음 블록에 있어.
-0199de5f-79ac-707b-b413-441dc5813895,0199279c-6f74-707a-c87b-11e13564588a,watching,He is watching TV.,그는 TV를 보고 있어.,그는 TV를 보고 있어.
+0199de5f-79ac-707b-b413-441dc5813895,0199279c-6f74-707a-c87b-11e13564588a,watching,He is watching TV.,그는 텔레비젼를 보고 있어.,그는 텔레비젼를 보고 있어.
 0199de5f-79b4-7041-88e7-e9d983058eb9,01992796-d40a-7040-a26b-31b5f4a86c26,quota,The team met their sales quota.,팀은 판매 목표를 달성했어.,팀은 판매 목표를 달성했어.
 0199de5f-79ba-70f2-91fe-4459f1ac88a6,01992797-0514-70d8-3583-ee1fd0b20d2c,truth,Always tell the truth.,항상 진실만 말해.,항상 진실만 말해.
 0199de5f-79c6-70a6-4e94-f81fb3218d5d,0199279b-814e-70b1-1556-7134afd30fd3,military,He served in the military.,그는 군 복무를 했어.,그는 군 복무를 했어.
@@ -728,7 +728,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-7c94-70e1-81e3-ecf4ff21aaee,01992799-5f12-702c-698a-77b31e7d1904,limited,Tickets are limited.,티켓이 한정되어 있어.,티켓이 한정되어 있어.
 0199de5f-7c9b-70a8-818a-3157209eb6b2,01992798-8e19-7029-e601-56ab56ab58b6,banking,He works in banking.,그는 은행에서 일해.,그는 은행에서 일해.
 0199de5f-7ca4-7059-a73b-3145c61101d2,01992798-ebc4-7014-98bc-e33e8d098685,disable,Please disable the alarm.,알람을 꺼줘.,알람을 꺼줘.
-0199de5f-7cab-701a-0ef5-a1467c9b9311,01992796-249d-7006-34f4-27e70f95bdf1,plus,Two plus two is four.,둘 더하기 둘은 넷이야.,둘 더하기 둘은 넷이야.
+0199de5f-7cab-701a-0ef5-a1467c9b9311,01992796-249d-7006-34f4-27e70f95bdf1,plus,Two plus two is four.,이 더하기 이는 사.,이 더하기 이는 사.
 0199de5f-7cc9-7044-bfef-70629de8b4cc,0199279c-1db9-706e-5974-3ac733adc9e7,spending,My spending is too high this month.,이번 달 지출이 너무 많아.,이번 달 지출이 너무 많아.
 0199de5f-7ccf-70e2-0677-43e9c7276daf,01992797-050f-70eb-9528-0ab9825c4857,trust,I trust you.,널 믿어.,널 믿어.
 0199de5f-7cd6-7024-a7d7-3eb0ba90a37f,0199279d-ee72-701c-2979-e4087b5020b0,potential,She has great potential.,그녀는 엄청난 잠재력을 가지고 있어.,그녀는 엄청난 잠재력을 가지고 있어.
@@ -742,7 +742,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-7d0b-7052-57bb-a5093d17bd6a,01992796-411a-70c6-be66-c39ecf328c28,wide,The river is very wide.,강은 아주 넓어.,강은 아주 넓어.
 0199de5f-7d11-70df-1bec-4dbcc4a2de71,01992797-f699-7078-ba3d-02549d1696af,placed,He placed the cup on the table.,그는 컵을 테이블 위에 올려놓았어.,그는 컵을 테이블 위에 올려놓았어.
 0199de5f-7d25-7075-78fa-7970c58a655b,01992798-af06-70c1-98b5-c2ac166bd4e3,calling,She’s calling her mom.,그녀는 엄마를 부르고 있어.,그녀는 엄마를 부르고 있어.
-0199de5f-7d30-7096-df9a-652aa4b6a30f,01992796-14d6-708b-9f79-842940c61f47,male,The male bird is colorful.,수컷 새는 알록달록해.,수컷 새는 알록달록해.
+0199de5f-7d30-7096-df9a-652aa4b6a30f,01992796-14d6-708b-9f79-842940c61f47,male,The male bird is colorful.,수컷 새는 화려하다.,수컷 새는 화려하다.
 0199de5f-7d36-7063-c2a3-e69846951ac3,01992796-38e2-70c8-4916-92984386d69d,till,Wait here till I come back.,내가 돌아올 때까지 여기서 기다려.,내가 돌아올 때까지 여기서 기다려.
 0199de5f-7d3d-7080-3691-334bdf7dd2a5,01992798-d45a-7098-2a0a-b56af68ee7da,credits,The movie credits rolled.,영화 엔딩 크레딧이 올라갔어.,영화 엔딩 크레딧이 올라갔어.
 0199de5f-7d44-70c1-d7f3-3a48bcd5f342,0199279d-3d1e-7071-d7de-d17dff859a75,financing,The bank offers car financing.,은행에서 자동차 할부금을 제공해.,은행에서 자동차 할부금을 제공해.
@@ -750,7 +750,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-7d54-7058-00fa-e381ddcc68a2,0199279a-761a-708d-adbc-a3fd0833e8ed,audience,The audience clapped loudly.,관객들이 큰 박수를 쳤어.,관객들이 큰 박수를 쳤어.
 0199de5f-7d5a-70f2-d75b-444487d9a9c3,01992797-d081-70e7-f30a-5796ecd97ad5,medium,She ordered a medium coffee.,그녀는 중간 사이즈 커피를 주문했어.,그녀는 중간 사이즈 커피를 주문했어.
 0199de5f-7d5f-70d4-dbcd-71cfb7279d9c,01992797-5d4d-7031-7acd-9686dec337c8,cursor,Move the cursor to the top.,커서를 위로 올려.,커서를 위로 올려.
-0199de5f-7d65-7038-42a4-6c34bd173eef,0199279f-e976-70d6-adde-50f7e38c12b7,preference,I have no preference.,선호도 없음.,선호도 없음.
+0199de5f-7d65-7038-42a4-6c34bd173eef,0199279f-e976-70d6-adde-50f7e38c12b7,preference,I have no preference.,특별히 선호하는 것은 없습니다.,특별히 선호하는 것은 없습니다.
 0199de5f-7d6b-70f5-f900-1771f36b3ef6,01992799-6cca-7020-cda1-c1df1bea428d,measure,Please measure the table.,테이블 크기를 재줘.,테이블 크기를 재줘.
 0199de5f-7d71-7013-7d38-a1809e96139f,019927a2-c45f-7069-482f-14d8fa5bd92d,installation,The installation was easy.,설치는 쉬웠어.,설치는 쉬웠어.
 0199de5f-7d7d-7052-28d3-aad83ba17259,01992796-c98e-7080-b712-37dfb6ef8cee,peace,We all want peace in the world.,우리 모두는 세상의 평화를 원해.,우리 모두는 세상의 평화를 원해.
@@ -850,7 +850,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-8186-7039-22ff-95eee9c10cfb,01992798-25b1-70bd-a70d-4f6301dd50fa,slowly,Please drive slowly.,천천히 운전하세요.,천천히 운전하세요.
 0199de5f-818c-70c2-d8f2-342e4ae8ada6,01992796-482e-7018-514b-84b601e47084,alert,Stay alert while driving.,운전 중 정신을 바짝 차리세요.,운전 중 정신을 바짝 차리세요.
 0199de5f-8191-703a-2e3c-a06d40fb28d6,01992796-e490-7042-417d-aef2af95dd92,serve,They serve lunch at noon.,그들은 정오에 점심을 제공합니다.,그들은 정오에 점심을 제공합니다.
-0199de5f-819c-70f0-e195-459c3d5b1452,01992796-fc7d-70c1-6de1-1ff981987480,teeth,Brush your teeth twice a day.,하루에 두 번 양치질을 합니다.,하루에 두 번 양치질을 합니다.
+0199de5f-819c-70f0-e195-459c3d5b1452,01992796-fc7d-70c1-6de1-1ff981987480,teeth,Brush your teeth twice a day.,하루에 두 번 양치질 하세요.,하루에 두 번 양치질 하세요.
 0199de5f-81ba-705e-e14b-d33fc10af198,019936a0-6dfc-7080-f442-7271df0992c1,y,The word 'yes' starts with Y.,'예'라는 단어는 Y로 시작합니다.,'예'라는 단어는 Y로 시작합니다.
 0199de5f-81c0-7026-f454-c8eb407fbd34,01992799-c496-702b-e4f1-0a60c2ab1050,regular,He is a regular customer.,그는 단골손님입니다.,그는 단골손님입니다.
 0199de5f-81c6-70ce-6aa9-0e4e5ad82c54,01992796-f11b-7051-f4d1-3bb2cbe20987,spent,She spent all her money.,그녀는 돈을 다 썼습니다.,그녀는 돈을 다 썼습니다.
@@ -925,9 +925,9 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-8638-700e-61bb-8566730be040,01992797-fdf3-70d0-ec2d-1c07d0f97046,proper,Use proper language in class.,수업 시간에는 적절한 언어를 사용하세요.,수업 시간에는 적절한 언어를 사용하세요.
 0199de5f-867e-70a1-630c-174d3c47b09a,01992797-77c4-7076-71d4-d09783c96397,equity,The company values equity and fairness.,회사는 형평성과 공정성을 중시한다.,회사는 형평성과 공정성을 중시한다.
 0199de5f-8684-70f2-efd4-573a1cddff66,01992796-853a-70d0-998d-f522cfa3c2e2,frame,The photo is in a gold frame.,사진은 금색 액자 안에 있다.,사진은 금색 액자 안에 있다.
-0199de5f-86c5-70fe-c7e7-313fab98f70d,01992796-d060-70c6-b32c-c75e826fa6f0,prime,Seven is a prime number.,7은 소수이다.,칠은 소수이다.
+0199de5f-86c5-70fe-c7e7-313fab98f70d,01992796-d060-70c6-b32c-c75e826fa6f0,prime,This is prime beef.,이것은 최고급 소고기입니다.,이것은 최고급 소고기입니다.
 0199de5f-86d3-705b-a31c-a5e383e4eef9,0199279a-e962-7077-5750-8cca52392922,distance,The distance between cities is short.,도시간 거리는 짧다.,도시간 거리는 짧다.
-0199de5f-8703-7015-7f3e-b6d814dd15d4,01992798-585c-70c4-4921-ca9072895922,vagina,The doctor explained female anatomy clearly.,의사가 여성의 해부학적 구조를 명확하게 설명했다.,의사가 여성의 해부학적 구조를 명확하게 설명했다.
+0199de5f-8703-7015-7f3e-b6d814dd15d4,01992798-585c-70c4-4921-ca9072895922,vagina,I was worried about my own vagina.,나는 내 질에 대해 걱정하고 있었다.,나는 내 질에 대해 걱정하고 있었다.
 0199de5f-870c-70e3-f520-c268c5a0d443,019927a4-27fe-7005-7743-ebd04f1c9dc0,understanding,Thank you for your understanding.,이해해 주셔서 감사합니다.,이해해 주셔서 감사합니다.
 0199de5f-8712-70d3-5739-1bddff6703dc,01992796-4e55-70bc-f07b-9b9720ddf11f,avoid,You should avoid junk food.,정크 푸드는 피하세요.,정크 푸드는 피하세요.
 0199de5f-8797-7044-beed-673dfd3c344f,01992797-4a7b-7070-f785-b2ee910a8165,cattle,The cattle are grazing in the field.,소들이 들판에서 풀을 뜯고 있습니다.,소들이 들판에서 풀을 뜯고 있습니다.
@@ -1115,7 +1115,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-9433-70a8-b799-da79cf9eab7e,01992799-c327-7051-bfc6-a2d74dfe0d4a,refresh,Please refresh the page.,페이지를 새로고침하세요.,페이지를 새로고침하세요.
 0199de5f-9445-7073-c88f-728d6c770fe7,01992797-bc43-702e-9662-2bb2f8c2e226,lawyer,The lawyer helped his client.,변호사는 의뢰인을 도왔습니다.,변호사는 의뢰인을 도왔습니다.
 0199de5f-944b-7056-f8d9-5623af02fce7,019927a3-819d-7076-dbe6-eef3f7fb0011,circumstances,"Under these circumstances, we must wait.",이런 상황에서는 기다려야 합니다.,이런 상황에서는 기다려야 합니다.
-0199de5f-945e-7079-8b4c-dd6e8f81d8b8,01992798-0b4f-70ce-41df-9756ec973131,render,The artist will render the image in 3D.,아티스트가 이미지를 3D로 렌더링할 것입니다.,아티스트가 이미지를 삼디로 렌더링할 것입니다.
+0199de5f-945e-7079-8b4c-dd6e8f81d8b8,01992798-0b4f-70ce-41df-9756ec973131,render,The artist will render the image in 3D.,아티스트가 이미지를 3D로 렌더링할 것입니다.,아티스트가 이미지를 쓰리디로 렌더링할 것입니다.
 0199de5f-946c-7059-94db-881bed52d42d,0199279a-f8b3-7072-979e-52c1cdc15f97,employee,Every employee got a bonus.,모든 직원은 보너스를 받았습니다.,모든 직원은 보너스를 받았습니다.
 0199de5f-9473-7065-751a-2360793ecc40,01992796-821a-70ff-4a73-649ce08c1ef1,flesh,The tiger tore the flesh.,호랑이가 살을 찢었습니다.,호랑이가 살을 찢었습니다.
 0199de5f-947a-70df-9b69-3cf30a5cad4c,0199279b-4319-7034-cc63-8c913144c303,homeless,They built homes for homeless people.,그들은 노숙자들을 위해 집을 지었습니다.,그들은 노숙자들을 위해 집을 지었습니다.
@@ -1133,7 +1133,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-94e6-705b-433f-748745c7130c,01992796-5f3a-70c0-a910-57807df1416f,catch,Catch the ball!,공을 잡아라!,공을 잡아라!
 0199de5f-94ed-7002-e985-dfce689fe393,0199277f-a9e7-70a5-53af-763ed676cda0,aged,The wine is aged for ten years.,와인은 10년 동안 숙성되었습니다.,와인은 십년 동안 숙성되었습니다.
 0199de5f-9506-702c-fe72-44fc1fabf8d7,01992798-26c7-709a-bbd9-0db76cf99810,smoker,He’s a heavy smoker.,그는 담배를 많이 피웁니다.,그는 담배를 많이 피웁니다.
-0199de5f-950b-704d-fe0c-4533336561b7,0199279f-2de7-7001-98f4-fe19854cf1d0,equivalent,Ten dollars is equivalent to about thirteen thousand won.,10달러는 약 1만 3천 원에 해당합니다.,십달러는 약 만 삼천 원에 해당합니다.
+0199de5f-950b-704d-fe0c-4533336561b7,0199279f-2de7-7001-98f4-fe19854cf1d0,equivalent,"Please provide an amount of gold equivalent to 1,000 dollars.",1000달러에 해당하는 만큼의 금을 주십시오.,천달러에 해당하는 만큼의 금을 주십시오.
 0199de5f-9511-7071-1102-d6294afa0323,01992796-06e0-70c6-33ae-cefd87aabfbe,holy,Sunday is a holy day for many.,일요일은 많은 사람들에게 성일입니다.,일요일은 많은 사람들에게 성일입니다.
 0199de5f-951b-70a6-d742-c5120d0c1440,01992797-5ad4-7005-94d3-6581562dddcc,crisis,The country faced a financial crisis.,나라가 재정 위기에 직면했습니다.,나라가 재정 위기에 직면했습니다.
 0199de5f-9526-7006-5ec5-be69d2e1ee04,01992798-8070-70ae-4652-c9f9829f9717,applied,I applied for the job yesterday.,어제 그 일자리에 지원했습니다.,어제 그 일자리에 지원했습니다.
@@ -1296,7 +1296,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-a080-70d6-c246-1cb8442e1afa,01992797-1d97-702b-5424-b7279da04a8f,affect,The rain will affect the game.,비가 내려 경기에 차질이 생길 것 같습니다.,비가 내려 경기에 차질이 생길 것 같습니다.
 0199de5f-a086-7094-f718-9399458cf00c,0199279a-75db-70ef-fe2d-e80048672ca9,attitude,I like your positive attitude.,긍정적인 태도가 마음에 듭니다.,긍정적인 태도가 마음에 듭니다.
 0199de5f-a08d-706a-f074-74e92f316875,0199279a-954d-70f6-80a0-a144726fd5de,bringing,She’s bringing her dog to the park.,그녀는 공원에 개를 데리고 갑니다.,그녀는 공원에 개를 데리고 갑니다.
-0199de5f-a093-7015-07e4-5f31d69f981b,01992796-b481-7049-457d-a5c2db037f72,maize,Maize is another word for corn.,옥수수는 옥수수의 다른 말입니다.,옥수수는 옥수수의 다른 말입니다.
+0199de5f-a093-7015-07e4-5f31d69f981b,01992796-b481-7049-457d-a5c2db037f72,maize,Wheat and maize are important crops.,밀과 옥수수는 중요한 작물이다.,밀과 옥수수는 중요한 작물이다.
 0199de5f-a098-70be-66c7-af186ac9b220,01992797-037b-701c-7804-aa486b3df307,trend,This is the latest fashion trend.,이게 최신 패션 트렌드입니다.,이게 최신 패션 트렌드입니다.
 0199de5f-a09f-7089-4de6-994aa86b1f5a,0199279a-c503-705f-5794-de9d7573e212,contents,Check the contents of the box.,상자 내용물을 확인해 보세요.,상자 내용물을 확인해 보세요.
 0199de5f-a0ae-7067-f491-fb32099ae8b9,01992796-c0ff-701a-d9ef-21d7d39880b8,newly,He is newly married.,그는 신혼입니다.,그는 신혼입니다.
@@ -1691,7 +1691,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-b2b0-70a3-29e4-fb3d3d7ebc34,01992796-b941-7082-2b51-147304bb9bd5,midst,She stood in the midst of the crowd.,그녀는 군중 한가운데 서 있었습니다.,그녀는 군중 한가운데 서 있었습니다.
 0199de5f-b2b7-70d0-77e0-fd52a5435e0f,01992796-c425-70e1-e2c5-34b6f29b2f1b,ocean,The ocean is calm today.,오늘 바다는 잔잔합니다.,오늘 바다는 잔잔합니다.
 0199de5f-b2c9-7032-cd6c-b43f23f14ba4,01992796-1349-7090-3f8b-fa415afeea97,loop,The video plays in a loop.,비디오가 반복 재생됩니다.,비디오가 반복 재생됩니다.
-0199de5f-b2ce-7054-b9a1-f9fe0935ee06,0199279d-213f-70cc-4d1f-b11b75f77565,emergency,Call 119 in an emergency.,응급 상황 시에는 119에 전화하세요.,응급 상황 시에는 일일구에 전화하세요.
+0199de5f-b2ce-7054-b9a1-f9fe0935ee06,0199279d-213f-70cc-4d1f-b11b75f77565,emergency,Call 112 in an emergency.,응급 상황 시에는 112에 전화하세요.,응급 상황 시에는 일.일.이에 전화하세요.
 0199de5f-b2d5-7055-97f7-0c5896e5b9ed,019927a0-15b1-700c-2cb6-0d1e71ddfc54,ridiculous,That idea sounds ridiculous.,그 아이디어는 말도 안 됩니다.,그 아이디어는 말도 안 됩니다.
 0199de5f-b2dc-7077-8c58-145d96d875c3,0199279c-2a41-70f1-b1a0-0d63c8c16de0,strategy,We need a new business strategy.,새로운 사업 전략이 필요합니다.,새로운 사업 전략이 필요합니다.
 0199de5f-b2e2-706f-e426-12e852e276a9,01992796-c247-7050-dd63-5684945a0611,noise,The noise is too loud.,소음이 너무 큽니다.,소음이 너무 큽니다.
@@ -1866,7 +1866,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-bc83-708d-8905-7e678c86fb56,0199279d-f8a8-700d-df33-635890c631a1,protected,The area is protected by law.,이 지역은 법으로 보호받고 있다.,이 지역은 법으로 보호받고 있다.
 0199de5f-bc9b-7065-7b38-aaa84b7f9d93,01992797-1638-70e6-7aae-fad747df8704,yahoo,Yahoo is an old web portal.,야후는 오래된 웹 포털이다.,야후는 오래된 웹 포털이다.
 0199de5f-bcb0-700b-7b4a-ff20a1c805c3,0199279a-edc1-70ed-a367-194a28ec23ed,downtown,Let’s go shopping downtown.,시내로 쇼핑하러 가자.,시내로 쇼핑하러 가자.
-0199de5f-bcc1-70bd-6ce3-2a2c5f5798f3,01992796-d615-7025-70c4-8447d9677b32,rapid,The river has a rapid current.,강은 물살이 빠르다.,강은 물살이 빠르다.
+0199de5f-bcc1-70bd-6ce3-2a2c5f5798f3,01992796-d615-7025-70c4-8447d9677b32,rapid,The river has a rapid current.,그 강은 물살이 빠르다.,그 강은 물살이 빠르다.
 0199de5f-bcea-70f6-f8f3-da6a83521263,0199279f-8fdf-70d6-9c8b-e5d680fd7245,maintained,The park is well maintained.,공원은 잘 관리되고 있다.,공원은 잘 관리되고 있다.
 0199de5f-bcf4-70bc-8153-1d96993a5a11,01992796-2beb-709b-0a61-c8c47e29552c,roof,The roof needs repair.,지붕을 수리해야 한다.,지붕을 수리해야 한다.
 0199de5f-bd23-708b-933d-79a7d844ce3a,019927a4-3a79-70a7-361a-e115c9ad071e,authentication,Enter your authentication code to log in.,로그인하려면 인증 코드를 입력하세요.,로그인하려면 인증 코드를 입력하세요.
@@ -2057,7 +2057,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-c7ef-70ff-1b89-5f412805a013,01992780-0d14-7047-18a4-edb4bf9edb6c,chip,I ate a potato chip.,나는 감자칩을 먹었습니다.,나는 감자칩을 먹었습니다.
 0199de5f-c7f5-7081-4cfb-00125a8ba8ab,0199279c-e2dd-7094-0d83-677d3cb5d610,conductor,The conductor led the orchestra.,지휘자가 오케스트라를 지휘했습니다.,지휘자가 오케스트라를 지휘했습니다.
 0199de5f-c7fb-705e-d615-e742993644b1,01992798-622b-703e-0049-6d4410856777,weapon,The police found the weapon.,경찰이 무기를 발견했습니다.,경찰이 무기를 발견했습니다.
-0199de5f-c80a-70ec-ead1-55391fef4db4,0199279b-8250-7003-889e-80a7c2d7ec19,minority,The minority group demanded equal rights.,소수 민족은 평등권을 요구했습니다.,소수 민족은 평등권을 요구했습니다.
+0199de5f-c80a-70ec-ead1-55391fef4db4,0199279b-8250-7003-889e-80a7c2d7ec19,minority,The minority group demanded equal rights.,소수 집단은 평등권을 요구했습니다.,소수 집단은 평등권을 요구했습니다.
 0199de5f-c810-70a1-0742-3544b5bc8d8d,019927a1-5518-70ad-4c73-5c7638b7ea6f,maintenance,The building is under maintenance.,건물은 보수 공사 중입니다.,건물은 보수 공사 중입니다.
 0199de5f-c81b-701f-3edb-8f37675d9efe,0199279c-2c2f-70b8-4327-fd7b70c070f2,struggle,He struggled to carry the box.,그는 상자를 옮기느라 애썼습니다.,그는 상자를 옮기느라 애썼습니다.
 0199de5f-c82e-701e-9eba-cac57d20286b,0199277f-1ddb-70fa-8fdd-a39b1fc98f73,bow,He gave a polite bow.,그는 정중하게 절했습니다.,그는 정중하게 절했습니다.
@@ -2267,7 +2267,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 0199de5f-d043-7037-d06b-a6fd000930d4,019936a0-5072-70fd-89b6-f5a86a1a460d,l,The word 'Love' starts with L.,'사랑'이라는 단어는 L로 시작한다.,'사랑'이라는 단어는 L로 시작한다.
 0199de5f-d050-7040-663c-fc3a2e3a9640,0199277f-556b-709e-342b-39a0725c763a,lad,The young lad ran across the field.,어린 소년은 들판을 가로질러 달렸다.,어린 소년은 들판을 가로질러 달렸다.
 0199de5f-d057-7081-c452-4e92eef0e7b3,019927a0-d0ff-70fd-6b1f-5c701d42f501,continually,She continually improves her skills.,그녀는 끊임없이 기술을 향상시킨다.,그녀는 끊임없이 기술을 향상시킨다.
-0199de5f-d06e-7034-7edc-d07d0398f0e6,01992797-9f39-70ad-c6d9-eb0e8672a9f7,helper,The teacher’s helper handed out papers.,교사 보조가 종이를 나눠주었다.,교사 보조가 종이를 나눠주었다.
+0199de5f-d06e-7034-7edc-d07d0398f0e6,01992797-9f39-70ad-c6d9-eb0e8672a9f7,helper,The teacher’s helper handed out papers.,교사 보조자가 종이를 나눠주었다.,교사 보조자가 종이를 나눠주었다.
 0199de5f-d07d-70b1-c4c1-7a2032986531,01992796-9ec6-7016-896d-865827bb33cc,ideal,This house is ideal for a small family.,이 집은 소가족에게 이상적이다.,이 집은 소가족에게 이상적이다.
 0199de5f-d089-70c8-5655-a63f4cc0db08,019927a3-372e-7046-17a2-e6974287dbb5,significance,The event has great cultural significance.,이 행사는 큰 문화적 의미를 지닌다.,이 행사는 큰 문화적 의미를 지닌다.
 0199de5f-d08f-7096-d97b-dde2d273c997,01992796-f61d-7006-6a00-c4d5ded58f50,storm,A heavy storm hit the city.,강한 폭풍이 도시를 강타했다.,강한 폭풍이 도시를 강타했다.
@@ -25218,7 +25218,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 019a47a9-f4e3-7063-28a0-a764fdc9f46b,01992797-59c3-704e-3003-817ae3015bc6,create,I create a picture.,저는 그림을 그립니다.,저는 그림을 그립니다.
 019a47a9-f51d-703c-e9da-8715d6ed22e2,01992798-d7cf-7033-903b-74969217c07c,culture,I learn about culture.,저는 문화에 대해 배웁니다.,저는 문화에 대해 배웁니다.
 019a47a9-f564-7004-7128-75d1b928a0a6,0199277f-279e-704f-9809-69f1798a49d1,cup,This cup is full.,이 컵은 가득 차 있어요.,이 컵은 가득 차 있어요.
-019a47a9-f5b5-705e-e55f-2fce79f251c0,0199279a-d437-7064-66d0-e0f01081562b,customer,The customer is happy.,손님은 행복해요.,손님은 행복해요.
+019a47a9-f5b5-705e-e55f-2fce79f251c0,0199279a-d437-7064-66d0-e0f01081562b,customer,Good service enhances the customer experience.,좋은 서비스는 고객 경험을 향상 시킨다.,좋은 서비스는 고객 경험을 향상 시킨다.
 019a47a9-f5de-70cb-b93a-fa3519e119db,0199277f-2811-7027-2133-9d777c0abd95,cut,Please cut the paper.,종이를 잘라 주세요.,종이를 잘라 주세요.
 019a47a9-f63c-70fe-63f8-ad7c65846777,0199277f-2873-7040-d56a-95ab9a0033fe,dad,My dad is strong.,저희 아빠는 강해요.,저희 아빠는 강해요.
 019a47a9-f692-701d-2f94-58fbe276abf5,01992796-6c5e-701e-e10b-94c41a38c842,dance,They dance well.,그들은 춤을 잘 춰요.,그들은 춤을 잘 춰요.
@@ -25466,7 +25466,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 019a47aa-3cab-7060-527d-7aec2f252f7c,01992796-ac3e-70e6-5702-04124b426844,learn,I want to learn Spanish.,스페인어를 배우고 싶습니다.,스페인어를 배우고 싶습니다.
 019a47aa-3cdd-70e0-ee05-5186abc6dcfc,01992796-ac5f-7045-6941-0c762c79dde3,leave,Please leave the room.,방에서 나가주세요.,방에서 나가주세요.
 019a47aa-3d56-7057-c1c2-84520c473f69,01992796-105c-703b-e2ba-fbbab353849d,left,I have no money left.,돈이 하나도 없어.,돈이 하나도 없어.
-019a47aa-3db5-704e-4a8b-daa29d2afc6e,0199277f-5787-70b0-f5b7-b45fc1aa0f4e,leg,My leg hurts after running.,달리기 후 다리가 아파요.,달리기 후 다리가 아파요.
+019a47aa-3db5-704e-4a8b-daa29d2afc6e,0199277f-5787-70b0-f5b7-b45fc1aa0f4e,leg,My leg hurts after running.,달리기 하고 다리가 아파요.,달리기 하고 다리가 아파요.
 019a47aa-3e01-7033-b7f8-b49beed55e56,01992797-bedd-70be-d907-96da81f959d1,lesson,Today's lesson is about history.,오늘 수업은 역사에 관한 것입니다.,오늘 수업은 역사에 관한 것입니다.
 019a47aa-3e51-7097-f3f8-fe115b94d468,0199277f-5889-7080-afec-900b8a8f2d37,let,Let me help you with that.,내가 도와줄게.,내가 도와줄게.
 019a47aa-3e95-708e-8d17-cfc673eb3f7a,01992797-bef9-7070-0df2-940f91a68ccb,letter,I received a letter in the mail.,우편으로 편지를 받았습니다.,우편으로 편지를 받았습니다.
@@ -25863,7 +25863,7 @@ id,word_id,word,sentence,ko_translation,ko_read_aloud
 019a47aa-b06d-7060-35e7-e7ce5026ce94,01992797-07cc-700a-f9bc-c5a3e17fd6b0,uncle,My uncle lives in New York.,삼촌은 뉴욕에 사세요.,삼촌은 뉴욕에 사세요.
 019a47aa-b0ae-7079-a5cc-10eb694b3e56,01992797-07de-70f6-0228-c55f90b0c0b3,under,The cat is under the table.,고양이가 테이블 밑에 있어요.,고양이가 테이블 밑에 있어요.
 019a47aa-b0ff-70f5-c5fa-96024555d93d,019927a0-6bb9-70b5-8da4-8bcd617d501b,understand,I don’t understand this question.,이 질문을 이해할 수 없어요.,이 질문을 이해할 수 없어요.
-019a47aa-b148-70a9-98fc-26c876f66e46,019927a0-7104-701a-4c2f-099df8011f97,university,She is studying at the university.,삼촌은 대학교에서 공부하고 있어요.,삼촌은 대학교에서 공부하고 있어요.
+019a47aa-b148-70a9-98fc-26c876f66e46,019927a0-7104-701a-4c2f-099df8011f97,university,She is studying at the university.,그녀는 대학교에서 공부하고 있어요.,그녀는 대학교에서 공부하고 있어요.
 019a47aa-b17a-7011-866a-7f41c7215235,01992797-0933-7062-f5a2-4e9d29f654c1,until,I will wait until you finish.,당신이 끝날 때까지 기다릴게요.,당신이 끝날 때까지 기다릴게요.
 019a47aa-b1bb-7015-c8ab-fffdf2c3f995,0199277f-0b6b-70d4-6066-e02f4ae59b5a,up,He climbed up the ladder.,삼촌은 사다리를 올라갔어요.,삼촌은 사다리를 올라갔어요.
 019a47aa-b1fe-70ff-3b2d-2e6260ba825f,0199279c-627a-702e-76c2-6bd0ce999211,upstairs,The bathroom is upstairs.,화장실은 위층에 있어요.,화장실은 위층에 있어요.
