@@ -26,6 +26,12 @@ RETRIES = 2
 DEFAULT_REASONING_EFFORT = "low"
 REASONING_EFFORTS = ("none", "low", "medium", "high", "xhigh", "max")
 
+MODEL = "gpt-5.6-luna"
+# MODEL = "gpt-6-astra"
+# MODEL = "gpt-5.6-sol"
+# MODEL = "gpt-5.6-terra"
+# MODEL = "gpt-5.6-luna"
+
 WORD_PATTERN = re.compile(r"^[A-Za-z][A-Za-z'-]*$")
 WINDOWS_RESERVED_NAMES = {
     "CON",
@@ -157,6 +163,8 @@ def build_codex_command(
         "--skip-git-repo-check",
         "--cd",
         str(PROJECT_DIR),
+        "--model",
+        MODEL,
         "--config",
         f'model_reasoning_effort="{reasoning_effort}"',
         "--sandbox",
